@@ -21,8 +21,6 @@ An online machine learning system that adaptively combines six market-direction 
 - [Limitations](#limitations)
 - [Roadmap](#roadmap)
 - [Contributing](#contributing)
-- [License](#license)
-- [Author](#author)
 - [Acknowledgements and References](#acknowledgements-and-references)
 
 ## About the Project
@@ -185,11 +183,11 @@ The reported learner metric is an expected mistake count, not a single random si
 ## Limitations
 
 - Binary classification loss ignores return magnitude, transaction costs, leverage, and other trading frictions.
-- The theoretical benchmark is the best **fixed** expert, not an oracle that switches strategies as market regimes change.
-- The empirical experiment covers one asset, six hand-designed predictors, and one historical window.
+- The theoretical benchmark is the best **fixed** expert, not a speculator that switches strategies as market regimes change.
+- The empirical experiment covers a single asset, six hand-designed predictors, and one historical window.
 - Sequential updates can be sensitive to observation order, noisy signals, and data quality.
 
-This repository documents an academic machine learning experiment, not a validated or production-ready trading system.
+This repository documents an academic machine learning experiment, not validated or production-ready.
 
 ## Roadmap
 
@@ -200,21 +198,6 @@ This repository documents an academic machine learning experiment, not a validat
 - [ ] Compare against switching-expert and adaptive-expert benchmarks.
 - [ ] Expand the expert pool with learned predictors and macroeconomic signals.
 - [ ] Evaluate return magnitude, transaction costs, and risk-adjusted performance.
-
-## Contributing
-
-Suggestions for improving the methodology, extending the evaluation, or making the experiments easier to reproduce are welcome through GitHub issues or pull requests, where enabled.
-
-## License
-
-No software license is specified in the supplied project report. Consult the repository's license, if present, for permissions and reuse terms.
-
-## Author
-
-**Bao Nguyen**  
-Department of Applied Mathematics  
-University of Colorado Boulder  
-Graduate Theory of Machine Learning Project | April 2026
 
 [Full project report](docs/project_report.pdf)
 
